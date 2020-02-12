@@ -1,4 +1,4 @@
-Here are some pointers how you can use git to create a clean set of commits for possible inclusion in Erlang/OTP.
+Here are some pointers how you can use git to create a clean set of commits.
 
 h3. Amending to previous git commit
 
