@@ -40,4 +40,4 @@ compiled and that it works.
 
 Check your coding style:
 
-* Make sure your changes follow the norme
+* Make sure your changes follow the norme.
