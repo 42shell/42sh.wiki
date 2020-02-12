@@ -1,10 +1,8 @@
 # Contributing to 42sh
 
-(this page was forked from the erlang contributing guidelines)
-
 ## Submitting Pull Requests
 
-You can contribute to Erlang/OTP by opening a Pull Request.
+You can contribute to 42sh by opening a Pull Request.
 
 Make sure you create a new branch for your pull request with `git checkout -b new-branch-name`.
 Give the branch a short but descriptive name, like `input/ctrl-segv-fix`.
