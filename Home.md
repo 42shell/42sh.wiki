@@ -17,3 +17,4 @@ Useful resources:
 * [2. Shell Command Language](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/V3_chap02.html)
 * [Bash Reference Manual](https://www.gnu.org/savannah-checkouts/gnu/bash/manual/bash.html)
 * [GNU libc Job Control Manual](https://www.gnu.org/software/libc/manual/html_node/Job-Control.html)
+* [42 PDF](https://cdn.intra.42.fr/pdf/pdf/6352/42sh.fr.pdf)
