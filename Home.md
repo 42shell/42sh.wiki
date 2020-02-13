@@ -11,3 +11,9 @@ Read this before contributing:
 You can see what is left to do using the [Projects page](https://github.com/42shell/42sh/projects/1) on github. If you have started to work on a feature, add it to the `In progress` column.
 
 In order to be merged, a pull request has to be reviewed by 2 persons and pass all CI tests (except `codecov/patch`). Don't use `rebase and merge` or `squash and merge` when you merge a pull request to master.
+
+Useful resources:
+* [1.6. Built-In Utilities](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/V3_chap01.html#tagtcjh_18)
+* [2. Shell Command Language](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/V3_chap02.html)
+* [Bash Reference Manual](https://www.gnu.org/savannah-checkouts/gnu/bash/manual/bash.html)
+* [GNU libc Job Control Manual](https://www.gnu.org/software/libc/manual/html_node/Job-Control.html)
